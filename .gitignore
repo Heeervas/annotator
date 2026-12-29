@@ -1,0 +1,46 @@
+# Dependencies & build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+Thumbs.db
+result
+result-*
+
+# Local-only worktrees, caches, data & scratch (live data stays outside the repo)
+/data/
+/.worktrees/
+/.scratch/
+/.cache/
+/.config/
+/.local/
+/.npm/
+
+# Local databases & runtime state
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Secrets, keys & local env overrides (never committed)
+.env
+.env.*
+.envrc
+.envrc.*
+*.pem
+*.key
+auth.json
+
+# Local work, browser evidence and review data
+private/
+/tasks/
+/outputs/
+/annotator.js
+/review.html
+*.review.html
+private.json
+private.md
+report.json
+report.md
